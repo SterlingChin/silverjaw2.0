@@ -35,8 +35,11 @@ export function Speaking() {
             what broke, and what I learned along the way.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
-            <Link href="/mcp-dev-summit" className="button-secondary">
-              Talks &amp; resources
+            <Link href="/talks" className="button-secondary">
+              All talks
+            </Link>
+            <Link href="/podcasts" className="text-link">
+              Podcast appearances
             </Link>
             <a
               href="https://www.linkedin.com/in/sterlingchin/"

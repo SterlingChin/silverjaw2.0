@@ -63,8 +63,8 @@ export const contentItems: ContentItem[] = [
   {
     type: "Blog",
     title: "How to Use Postman's MCP Server in Cursor",
-    url: "https://sterlingatpostman.substack.com/p/how-to-use-postmans-mcp-server-in",
-    date: "Jan 2026",
+    url: "https://postmandeveloperrelations.substack.com/p/how-to-use-postmans-mcp-server-in",
+    date: "Feb 2026",
   },
   {
     type: "Media",
