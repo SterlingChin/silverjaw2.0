@@ -7,6 +7,9 @@ Sterling Chin is the founder of Sannr, an API client for coding agents that keep
 - [Home](https://sterlingchin.com/) - Sterling's founder story, current work on Sannr, selected projects, writing, talks, and contact links.
 - [MARVIN](https://sterlingchin.com/marvin) - Open-source AI chief of staff for Claude Code.
 - [Clara](https://sterlingchin.com/clara) - API-readiness agent and foundation for the Postman Claude Code plugin.
+- [Writing](https://sterlingchin.com/writing) - Essays and posts from Sterling's Substack, the Inngest blog, the Postman blog, and the Postman DevRel Substack.
+- [Talks](https://sterlingchin.com/talks) - Conference talks, keynotes, meetups, recorded sessions, and video series appearances.
+- [Podcasts](https://sterlingchin.com/podcasts) - Podcast and show guest appearances.
 - [MCP Dev Summit 2026](https://sterlingchin.com/mcp-dev-summit) - Talk resources for "Building MARVIN: What Teaching a Non-Technical Marketer to Use MCP Taught Me About AI Adoption."
 
 ## Key Projects

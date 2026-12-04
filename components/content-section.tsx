@@ -1,7 +1,8 @@
 "use client"
 
 import { useState } from "react"
-import { ArrowUpRight } from "lucide-react"
+import Link from "next/link"
+import { ArrowRight, ArrowUpRight } from "lucide-react"
 import { contentItems, type ContentItem } from "@/data/content"
 
 type ContentFilter = "All" | ContentItem["type"]
@@ -105,17 +106,23 @@ export function ContentSection() {
           ))}
         </ul>
 
-        {filtered.length > initialLimit ? (
-          <button
-            type="button"
-            aria-expanded={expanded}
-            aria-controls="content-list"
-            onClick={() => setExpanded((value) => !value)}
-            className="button-secondary mt-6"
-          >
-            {expanded ? "Show fewer" : `Show all ${filtered.length}`}
-          </button>
-        ) : null}
+        <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-4">
+          {filtered.length > initialLimit ? (
+            <button
+              type="button"
+              aria-expanded={expanded}
+              aria-controls="content-list"
+              onClick={() => setExpanded((value) => !value)}
+              className="button-secondary"
+            >
+              {expanded ? "Show fewer" : `Show all ${filtered.length}`}
+            </button>
+          ) : null}
+          <Link href="/writing" className="text-link inline-flex items-center gap-2">
+            All writing
+            <ArrowRight aria-hidden="true" className="h-4 w-4" />
+          </Link>
+        </div>
       </div>
     </section>
   )
